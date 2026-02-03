@@ -1,0 +1,23 @@
+@page "/ping"
+@inject IHttpClientFactory HttpClientFactory
+
+<h3>Ping API</h3>
+
+@if (result is null)
+{
+    <p>Carregando...</p>
+}
+else
+{
+    <pre>@result</pre>
+}
+
+@code {
+    private string? result;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var client = HttpClientFactory.CreateClient("Api");
+        result = await client.GetStringAsync("/api/ping");
+    }
+}

@@ -1,0 +1,39 @@
+﻿@inherits LayoutComponentBase
+
+<div class="container py-4">
+    <div class="row g-4">
+        <div class="col-12 col-md-3">
+            <div class="card shadow-sm rounded-4">
+                <div class="card-body">
+                    <h5 class="fw-bold mb-3">Financeiro.Web</h5>
+
+                    <div class="list-group">
+                        <NavLink class="list-group-item list-group-item-action" href="" Match="NavLinkMatch.All">
+                            🏠 Home
+                        </NavLink>
+
+                        <NavLink class="list-group-item list-group-item-action" href="counter">
+                            ➕ Counter
+                        </NavLink>
+
+                        <NavLink class="list-group-item list-group-item-action" href="weather">
+                            🌦️ Weather
+                        </NavLink>
+
+                        <NavLink class="list-group-item list-group-item-action" href="about">
+                            ℹ️ About
+                        </NavLink>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-9">
+            <div class="card shadow-sm rounded-4">
+                <div class="card-body">
+                    @Body
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
